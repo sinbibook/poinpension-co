@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-29T05:06:50.159248482Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-29T05:09:17.702324910Z",
     "templateType": "trip_g",
     "propertyId": "1b517ae3-0046-47bf-af61-07d2534527ce",
     "homepageId": "01a15873-b89d-7aec-af70-627bfcd8c90e"
@@ -22,7 +22,7 @@
     "checkin": "14:30",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 14시 30분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실 시 사전 연락 필수",
-    "usageGuide": "[입퇴실안내]\n- 입실: 14시 30분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실 시 사전 연락 필수\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n12개월 미만 무료이나 인원에는 포함\n\n[개별바베큐]\n- 이용 장소: 1층 야외테이블, 전객실 테라스\n- 바베큐 형태: 숯그릴, 전기그릴\n- 이용 요금: 1set 20,000원(숯 그릴) (1박기준/현장결제), 1set 10,000원 (전기 그릴) (1박기준/현장결제)\n- 신청 시간: ~20:00\n- 이용 시간: ~23:00\n- 우천 시 이용 불가\n※ 2가지 형태의 개별바비큐 가능, 사전 요청 필요\n※ 숯그릴은 1층 외부 이용, 전기그릴은 전객실 테라스 이용 가능\n※ 개인 화기 사용 금지\n※ 개인 화기 사용 적발 시 벌금(숯그릴 비용) 발생 가능\n\n[개별수영장]\n- 이용 객실: A2, B2, D2 (옥상)\n- 운영 기간: 26년 5월 23일 ~ 26년 9월 6일 \n- 온도: 냉수\n- 이용 시간: 입실 후~20:00\n※ 다음 날 오전 10:00\n- 수영장 크기: 7m/5.5m /1m\n※ 우천 시 이용 가능\n※ 수영장 내 취식, 음주 불가\n※ 조명 미설치로 늦은 밤 사용 불가\n※ 튜브 대여 가능(2개 1set 5,000원 / 현장 결제)\n※ 아쿠아슈즈 착용 불가\n※ 7~8월은 실내, 실외 수영장 모두 냉수 운영\n\n[애견동반]\n- 애견 동반 절대 불가, 위반 시 환불 없이 퇴실 조치\n\n[스파]\n- 이용 객실:A2, B2, D1, D2\n- 스파 형태: 2인용 제트스파\n- 이용 요금: 무료\n- 이용 시간: 입실 후~00:00\n- 온도 조절: 가능\n※ 물온도 : 40도까지 가능\n- 입욕제 사용 불가\n※ 스파 내 음식물 및 음주 후 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- OTT 이용 가능\n- 객실 내 소금, 식용유, 간장, 후추가 구비되어 있습니다.(상황에 따라 달라질 수 있습니다.)\n- 상비약 구비\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 10대 이상\n\n[픽업]\n- 픽업 종류: 마트픽업\n- 제공 픽업: 입퇴실\n- 마트명: 좋은마트\n- 1인당 15,000원 이상 구매 시 픽업/드랍 가능\n※ 관련 문의는 현장 문의",
+    "usageGuide": "[입퇴실안내]\n- 입실: 14시 30분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 23시 이후 입실 시 사전 연락 필수\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n12개월 미만 무료이나 인원에는 포함\n\n[개별바베큐]\n- 이용 장소: 1층 야외테이블, 전객실 테라스\n- 바베큐 형태: 숯그릴, 전기그릴\n- 이용 요금: 1set 20,000원(숯 그릴) (1박기준/현장결제), 1set 10,000원 (전기 그릴) (1박기준/현장결제)\n- 신청 시간: ~20:00\n- 이용 시간: ~23:00\n- 우천 시 이용 불가\n※ 2가지 형태의 개별바비큐 가능, 사전 요청 필요\n※ 숯그릴은 1층 외부 이용, 전기그릴은 전객실 테라스 이용 가능\n※ 개인 화기 사용 금지\n※ 개인 화기 사용 적발 시 벌금(숯그릴 비용) 발생 가능\n\n[개별수영장]\n- 이용 객실: A2, B2, D2 (옥상)\n- 운영 기간: 26년 5월 23일 ~ 26년 9월 6일 \n- 온도: 냉수\n- 이용 시간: 입실 후~20:00\n※ 다음 날 오전 10:00\n- 수영장 크기: 7m/5.5m /1m\n※ 우천 시 이용 가능\n※ 수영장 내 취식, 음주 불가\n※ 조명 미설치로 늦은 밤 사용 불가\n※ 튜브 대여 가능(2개 1set 5,000원 / 현장 결제)\n※ 아쿠아슈즈 착용 불가\n※ 7~8월은 실내, 실외 수영장 모두 냉수 운영\n\n[애견동반]\n- 애견 동반 절대 불가, 위반 시 환불 없이 퇴실 조치\n\n[스파]\n- 이용 객실:A2, B2, D1, D2\n- 스파 형태: 2인용 제트스파\n- 이용 요금: 무료\n- 이용 시간: 입실 후~00:00\n- 온도 조절: 가능\n※ 물온도 : 40도까지 가능\n- 입욕제 사용 불가\n※ 스파 내 음식물 및 음주 후 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- OTT 이용 가능\n- 객실 내 소금, 식용유, 간장, 후추가 구비되어 있습니다.(상황에 따라 달라질 수 있습니다.)\n- 상비약 구비\n\n[주차장]\n- 주차장 보유\n- 주차 대수: 10대 이상\n\n[픽업]\n- 픽업 종류: 마트픽업\n- 제공 픽업: 입퇴실\n- 마트명: 좋은마트\n- 1인당 15,000원 이상 구매 시 픽업/드랍 가능\n※ 관련 문의는 현장 문의",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -111,17 +111,9 @@
             "blockId": null
           },
           {
-            "id": "01a1f7ea-a04d-7565-b3fe-72994ea6da57",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0d1a45de-0e3a-44c8-908c-b45cf58dab4e/main/1795160710919-odtfzk583o.jpg",
-            "sortOrder": 4,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
             "id": "01a1f7ea-a064-76d9-a7da-f6e72055409b",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0d1a45de-0e3a-44c8-908c-b45cf58dab4e/main/1795160710922-sxdndyw11s.jpg",
-            "sortOrder": 5,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -129,7 +121,7 @@
           {
             "id": "01a1f7ea-a076-7703-8eed-bd19a31e30ef",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0d1a45de-0e3a-44c8-908c-b45cf58dab4e/main/1795160710919-16icyqk315.jpg",
-            "sortOrder": 6,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -137,7 +129,7 @@
           {
             "id": "01a1f7ea-a06d-7a37-9536-39d58cd08255",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0d1a45de-0e3a-44c8-908c-b45cf58dab4e/main/1795160710916-ilo8r0e8kh.jpg",
-            "sortOrder": 7,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -145,7 +137,7 @@
           {
             "id": "01a1f7ea-a05a-7d8c-8a36-e5af0e8e721b",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/0d1a45de-0e3a-44c8-908c-b45cf58dab4e/main/1795160710917-qvyp97i418.jpg",
-            "sortOrder": 8,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -343,7 +335,7 @@
           {
             "id": "01a1f7d4-b4c6-751c-8bf9-87d508ca8800",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/MhmeLAqK4iuv.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -353,7 +345,7 @@
           {
             "id": "01a1f7d4-b4c6-78e1-9edc-0090546faeae",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/nCxHh58qaoVd.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -361,7 +353,7 @@
           {
             "id": "01a20638-21b4-7ab5-b463-8093d8aa63e4",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/23/PeAzRigOvm9L.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -369,7 +361,7 @@
           {
             "id": "01a1f7d4-b4c6-7a38-8d7c-f6830f88543a",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/ntT8zbVROjYk.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -377,7 +369,7 @@
           {
             "id": "01a1f7d4-b4c6-7c78-9714-c41ab92e555b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/liMnJwKQNILP.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -385,7 +377,7 @@
           {
             "id": "01a1f7d4-b4c6-7eac-900f-1aecf95270ed",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/HnWBA5pF3Pry.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -393,7 +385,7 @@
           {
             "id": "01a1f7d4-b4c6-7f97-b7eb-5f534a4df9fe",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/ZTlfntrEFiua.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -401,7 +393,7 @@
           {
             "id": "01a1f7d4-b4c7-7029-a716-2156589083f4",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/XVciMqsbwmUH.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -409,7 +401,7 @@
           {
             "id": "01a1f7d4-b4c7-71df-aef7-5902ca7275c2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/DSN4TxEkPGOM.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -417,7 +409,7 @@
           {
             "id": "01a1f7d4-b4c7-7264-860c-672dcb8df612",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/yOMplKN9r251.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -425,7 +417,7 @@
           {
             "id": "01a1f7d4-b4c7-7441-9813-212917c98eb9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/VCau56A7lmoq.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -433,7 +425,7 @@
           {
             "id": "01a1f7d4-b4c7-753d-92c2-5496ca2d7efe",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/rIR8WHoxzYv5.jpg",
-            "sortOrder": 12,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -441,7 +433,7 @@
           {
             "id": "01a1f7d4-b4c7-7722-a8bc-b37ada7490a5",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/11/20/mviIEgf631xJ.jpg",
-            "sortOrder": 13,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
